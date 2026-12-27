@@ -1,0 +1,769 @@
+{
+   "runs" : [
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342557.62697,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1798342536.03924,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342536.2029,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1798342536.20281,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342536.57335,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/00-load.t",
+         "start" : 1798342536.5719,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342537.15613,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/10-compile.t",
+         "start" : 1798342536.87313,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342537.5704,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/20-new.t",
+         "start" : 1798342537.53806,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342538.06351,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/30-basics.t",
+         "start" : 1798342538.03244,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342538.84962,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/40-more.t",
+         "start" : 1798342538.51558,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342539.35602,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/case.t",
+         "start" : 1798342539.32588,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342539.85266,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/clear.t",
+         "start" : 1798342539.82843,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342540.15528,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/comment-spelling.t",
+         "start" : 1798342540.15503,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342540.55293,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/conjunction.t",
+         "start" : 1798342540.52426,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342540.86145,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/coverage.t",
+         "start" : 1798342540.86118,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342541.09397,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/critic.t",
+         "start" : 1798342541.0937,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342541.548,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/data.t",
+         "start" : 1798342541.4671,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342541.8728,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/dist.t",
+         "start" : 1798342541.87249,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342542.10667,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/eof.t",
+         "start" : 1798342542.10641,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342542.34296,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/eol.t",
+         "start" : 1798342542.34268,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342542.74435,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/equal.t",
+         "start" : 1798342542.71504,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342543.04718,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/fixme.t",
+         "start" : 1798342543.04692,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342552.67604,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/fuzz.t",
+         "start" : 1798342543.40121,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342546.21988,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "/opt/hostedtoolcache/perl/5.40.5/x64/bin/fuzz-harness-generator",
+         "start" : 1798342543.68378,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342546.17156,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "/opt/hostedtoolcache/perl/5.40.5/x64/bin/prove",
+         "start" : 1798342543.89391,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342545.48883,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "/tmp/_oR4BLFSvl",
+         "start" : 1798342544.30293,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342550.75314,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "/opt/hostedtoolcache/perl/5.40.5/x64/bin/fuzz-harness-generator",
+         "start" : 1798342546.61145,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342550.70029,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "/opt/hostedtoolcache/perl/5.40.5/x64/bin/prove",
+         "start" : 1798342546.8194,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342550.00645,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "/tmp/cQiOcj3Hqe",
+         "start" : 1798342547.22819,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342552.55683,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "/opt/hostedtoolcache/perl/5.40.5/x64/bin/fuzz-harness-generator",
+         "start" : 1798342551.14694,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342552.50191,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "/opt/hostedtoolcache/perl/5.40.5/x64/bin/prove",
+         "start" : 1798342551.35843,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342551.81664,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "/tmp/GvnCBg6a8W",
+         "start" : 1798342551.78811,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342552.95275,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/kwalitee.t",
+         "start" : 1798342552.95247,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342553.19238,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/links.t",
+         "start" : 1798342553.19212,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342553.43506,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/manifest.t",
+         "start" : 1798342553.43478,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342553.68066,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/metrics.t",
+         "start" : 1798342553.68034,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342553.9237,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/modules-used.t",
+         "start" : 1798342553.92344,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342554.16324,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/no404s.t",
+         "start" : 1798342554.16297,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342554.40525,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/noopentickets.t",
+         "start" : 1798342554.40502,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342554.64164,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/noplan.t",
+         "start" : 1798342554.64143,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342554.87803,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/pod-cm.t",
+         "start" : 1798342554.87782,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342555.11352,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/pod-snippets.t",
+         "start" : 1798342555.11333,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342555.34847,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/pod-spelling.t",
+         "start" : 1798342555.3482,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342555.58868,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/pod-synopsis.t",
+         "start" : 1798342555.58839,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342555.83072,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/pod.t",
+         "start" : 1798342555.8305,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342556.09382,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/port.t",
+         "start" : 1798342556.09359,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342556.5216,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/replace.t",
+         "start" : 1798342556.49375,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342556.84154,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/strict.t",
+         "start" : 1798342556.84123,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342557.0875,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/unused.t",
+         "start" : 1798342557.08721,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342557.33301,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/vars.t",
+         "start" : 1798342557.33272,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Class to handle text in an OO way",
+         "dir" : "/home/runner/work/Data-Text/Data-Text",
+         "finish" : 1798342557.57777,
+         "name" : "Data-Text",
+         "perl" : "5.40.5",
+         "run" : "t/version.t",
+         "start" : 1798342557.57746,
+         "version" : "0.20"
+      }
+   ],
+   "summary" : {
+      "/opt/hostedtoolcache/perl/5.40.5/x64/bin/fuzz-harness-generator" : {
+         "branch" : {
+            "covered" : 14,
+            "error" : 76,
+            "percentage" : 15.5555555555556,
+            "total" : 90,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 5,
+            "error" : 30,
+            "percentage" : 14.2857142857143,
+            "total" : 35,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 66,
+            "error" : 136,
+            "percentage" : 32.6732673267327,
+            "total" : 202
+         },
+         "subroutine" : {
+            "covered" : 13,
+            "error" : 5,
+            "percentage" : 72.2222222222222,
+            "total" : 18
+         },
+         "total" : {
+            "covered" : 98,
+            "error" : 247,
+            "percentage" : 28.4057971014493,
+            "total" : 345,
+            "uncoverable" : 0
+         }
+      },
+      "/opt/hostedtoolcache/perl/5.40.5/x64/bin/prove" : {
+         "branch" : {
+            "covered" : 2,
+            "error" : 2,
+            "percentage" : 50,
+            "total" : 4,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 14,
+            "percentage" : 100,
+            "total" : 14
+         },
+         "subroutine" : {
+            "covered" : 4,
+            "percentage" : 100,
+            "total" : 4
+         },
+         "total" : {
+            "covered" : 20,
+            "error" : 2,
+            "percentage" : 90.9090909090909,
+            "total" : 22,
+            "uncoverable" : 0
+         }
+      },
+      "/tmp/GvnCBg6a8W" : {
+         "branch" : {
+            "covered" : 62,
+            "error" : 1064,
+            "percentage" : 5.50621669626999,
+            "total" : 1126,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 34,
+            "error" : 661,
+            "percentage" : 4.89208633093526,
+            "total" : 695,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 306,
+            "error" : 1361,
+            "percentage" : 18.3563287342532,
+            "total" : 1667
+         },
+         "subroutine" : {
+            "covered" : 37,
+            "error" : 74,
+            "percentage" : 33.3333333333333,
+            "total" : 111
+         },
+         "total" : {
+            "covered" : 439,
+            "error" : 3160,
+            "percentage" : 12.1978327313143,
+            "total" : 3599,
+            "uncoverable" : 0
+         }
+      },
+      "/tmp/_oR4BLFSvl" : {
+         "branch" : {
+            "covered" : 213,
+            "error" : 913,
+            "percentage" : 18.9165186500888,
+            "total" : 1126,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 104,
+            "error" : 591,
+            "percentage" : 14.9640287769784,
+            "total" : 695,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 558,
+            "error" : 1134,
+            "percentage" : 32.9787234042553,
+            "total" : 1692
+         },
+         "subroutine" : {
+            "covered" : 60,
+            "error" : 52,
+            "percentage" : 53.5714285714286,
+            "total" : 112
+         },
+         "total" : {
+            "covered" : 935,
+            "error" : 2690,
+            "percentage" : 25.7931034482759,
+            "total" : 3625,
+            "uncoverable" : 0
+         }
+      },
+      "/tmp/cQiOcj3Hqe" : {
+         "branch" : {
+            "covered" : 213,
+            "error" : 913,
+            "percentage" : 18.9165186500888,
+            "total" : 1126,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 104,
+            "error" : 591,
+            "percentage" : 14.9640287769784,
+            "total" : 695,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 558,
+            "error" : 1134,
+            "percentage" : 32.9787234042553,
+            "total" : 1692
+         },
+         "subroutine" : {
+            "covered" : 60,
+            "error" : 52,
+            "percentage" : 53.5714285714286,
+            "total" : 112
+         },
+         "total" : {
+            "covered" : 935,
+            "error" : 2690,
+            "percentage" : 25.7931034482759,
+            "total" : 3625,
+            "uncoverable" : 0
+         }
+      },
+      "Total" : {
+         "branch" : {
+            "covered" : 542,
+            "error" : 2970,
+            "percentage" : 15.4328018223235,
+            "total" : 3512,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 257,
+            "error" : 1874,
+            "percentage" : 12.0600656968559,
+            "total" : 2131,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 1639,
+            "error" : 3768,
+            "percentage" : 30.3125577954503,
+            "total" : 5407
+         },
+         "subroutine" : {
+            "covered" : 201,
+            "error" : 183,
+            "percentage" : 52.34375,
+            "total" : 384
+         },
+         "total" : {
+            "covered" : 2639,
+            "error" : 8795,
+            "percentage" : 23.0802868637397,
+            "total" : 11434,
+            "uncoverable" : 0
+         }
+      },
+      "blib/lib/Data/Text.pm" : {
+         "branch" : {
+            "covered" : 38,
+            "error" : 2,
+            "percentage" : 95,
+            "total" : 40,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 10,
+            "error" : 1,
+            "percentage" : 90.9090909090909,
+            "total" : 11,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 137,
+            "error" : 3,
+            "percentage" : 97.8571428571429,
+            "total" : 140
+         },
+         "subroutine" : {
+            "covered" : 27,
+            "percentage" : 100,
+            "total" : 27
+         },
+         "total" : {
+            "covered" : 212,
+            "error" : 6,
+            "percentage" : 97.2477064220184,
+            "total" : 218,
+            "uncoverable" : 0
+         }
+      }
+   }
+}
